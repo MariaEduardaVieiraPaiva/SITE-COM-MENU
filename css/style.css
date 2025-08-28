@@ -1,0 +1,102 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: white
+}
+
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30;
+}
+
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20;
+}
+
+h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:18;
+}
+
+header{
+    background-color: black;
+    text-align: center;
+}
+footer{
+    background-color: black;
+    color: rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+ul{
+    color: white
+}
+
+figure{
+    text-align: center;
+}
+.imagem-conteudo{
+    border-radius:20px;
+    display: block;
+    margin: 50px auto;
+    max-width: 60%;
+    height: auto;
+    box-shadow: 0 20px 50px rgb(19, 20, 19); /*sombra de fundo*/
+    transition: transform 1.05s ease, box-shadow 1.05s ease ; /*animço suave*/
+
+}
+
+.container{
+    max-width: 800px;
+    margin: 0 auto;   /*centraliza*/
+    padding: 20px ;
+    background-color: rgb(7, 7, 7);
+    text-align: justify;
+    border-radius: 10px;
+    box-shadow: 0 20px 50px rgb(236, 3, 3); /*sombra de fundo*/
+    
+}
+h1, h2, h3{
+    color: rgb(243, 6, 6)
+}
+.imagem-conteudo:hover{
+    transform: scale(1.02);
+    box-shadow: 0 8px 16px rgb(19, 20, 19);
+    opacity: 0.59;
+}
+body{
+    background-color: rgb(0, 0, 0);
+    
+}
+/*menu*/
+nav {
+    background-color: #333;  /*cor de fundo*/
+    padding: 10px 0;
+}
+
+.menu {
+    list-style: none;  /*remove os marcadores (bolinhas) da lista */
+    display: flex; /* alinha os itens em linhas (horizontalmente) */
+    justify-content: center; /*centraliza os itens no meio da tela */
+    gap:  20px; /* espaço de 20 px entre os itens */
+}
+.menu a {
+    text-decoration: none;  /*remove o sublinhado dos links */
+    color:white; /* cor  do texto: branco */
+    font-weight: bold; /*deixa a fonte em negrito */
+    font-family: Arial, Helvetica, sans-serif ;/* fonte usada nos links */
+    padding: 8px 12px; /*espaçp interno para aumentar a "area clicavel" */
+    transition: background-color 0.3s; /* animaçaosuave quando o fundo mudar */
+    border-radius: 5px;
+}
+.menu a:hover {
+    background-color:rgb(255, 0, 0) ;
+}
